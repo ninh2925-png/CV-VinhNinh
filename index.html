@@ -1,0 +1,71 @@
+<!<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>CV bị khóa</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f2f2f2;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        input {
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="loginBox">
+    <h2>🔐 Nhập mật khẩu để xem CV</h2>
+    <input type="password" id="pass" placeholder="Nhập mật khẩu">
+    <br>
+    <button onclick="checkPass()">Vào</button>
+</div>
+
+<div class="box" id="cv" style="display:none;">
+    <h1>HỒ SƠ ỨNG TUYỂN</h1>
+    <h2>TRỢ LÝ XÁCH ĐỒ</h2>
+
+    <p><b>Họ tên:</b> Vũ Vĩnh Ninh</p>
+    <p><b>Học vấn:</b> Đang trong quá trình mài đũa chờ ngày tốt nghiệp</p>
+    <p><b>Ngôn ngữ:</b> Anh, Việt, Hàn, Nhật</p>
+
+    <p><b>Kỹ năng:</b></p>
+    <ul>
+        <li>ngoài việc cầm đồ chuyên nghiệp, còn có thể cầm thêm tay ng đẹp</li>
+        <li>Thành thạo ôm, hôn, các kiểu theo yêu cầu</li>
+    </ul>
+</div>
+
+<script>
+function checkPass() {
+    let pass = document.getElementById("pass").value;
+
+    if(pass === "2505") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("cv").style.display = "block";
+    } else {
+        alert("Sai mật khẩu rồi 😏");
+    }
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
